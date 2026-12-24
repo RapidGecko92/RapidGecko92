@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi all, I'm RapidGecko92 💻
 
-<!--
-**RapidGecko92/RapidGecko92** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Security engineer. Hello, world.
 
-Here are some ideas to get you started:
+### Away from the keyboard
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Loves podcasts
+- Collecting hobbies faster than time
+
+### Quick intro
+
+- 📍 Based in Cambridge, MA
+- 🎯 Interested in developer tooling and APIs
+- 🔭 Currently building a small CLI tool
+
+### Right now
+
+- 📍 Around Cambridge, MA
+- 🧪 Exploring Python
+
+### On my radar
+
+- developer tooling
+- APIs
+
+### Daily drivers
+
+- Elixir
+- TypeScript, React & Node.js
+- Python & PyTorch
+- Rust & WebAssembly
+- TypeScript
+- Lua
+- Python & Flask
+
+_Happy coding!_
